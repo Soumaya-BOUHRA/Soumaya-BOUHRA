@@ -81,7 +81,7 @@ I'm still growing as a developer. I do my best to write clean code and make webs
 ## 📈 GitHub Stats
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=Soumayabouhra&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Soumaya Bouhra&theme=radical&hide_border=true" />
 </div>
 
 ---
